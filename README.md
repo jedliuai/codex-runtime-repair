@@ -218,3 +218,9 @@ Nothing to install: it uses the built-in Windows PowerShell 5.1 and WPF.
 ```text
 codex windows powershell wpf desktop-app repair-tool runtime-cache winnat os-error-10013 openai msix efs
 ```
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+这个项目在我网站上的介绍：[jedliuai.com/lab/codex-runtime-repair](https://jedliuai.com/lab/codex-runtime-repair/)
